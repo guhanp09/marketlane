@@ -61,4 +61,4 @@ earnings concentration, not fairness. Human research and a bounded pilot are pre
 
 [Assignment solver documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html)
 
-MIT-licensed source. Initial implementation: November 2026.
+MIT-licensed source.

@@ -1,4 +1,4 @@
-# Decision records — November 2026
+# Decision records
 
 1. **Model actual constraints.** A potential transaction must satisfy skills, minimum quality, availability and seller
    payout after the platform fee. A job that expires remains in the fulfilment denominator.

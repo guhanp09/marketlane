@@ -2,6 +2,8 @@
 
 **Test a marketplace launch assumption before spending on supply or acquisition.**
 
+Original project work ran from July to December 2022. The GitHub edition was published on 11 November 2026. The simulator, toolchain and results below describe the published edition.
+
 MarketLane models a two-sided creative-services market with supplier capacity, skill compatibility, minimum payouts,
 buyer budgets, quality requirements and expiring demand. It compares launch breadth, fee choices and matching policies,
 then reconciles fulfilment, seller earnings and platform contribution. This is a decision-support simulator, not a

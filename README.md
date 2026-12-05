@@ -1,15 +1,21 @@
 # MarketLane
 
-**Test a marketplace launch assumption before spending on supply or acquisition.**
+Compare launch scope, pricing and matching policies for a creative-services marketplace with limited seller capacity.
+
+**[Compare launch policies](https://guhanp09.github.io/project-portfolio/marketlane/)** · [Decision memo](reports/decision.md) · [Run from source](#run)
+
+[![MarketLane walkthrough showing fill, modeled contribution and wait under oldest-first matching](https://guhanp09.github.io/project-portfolio/assets/previews/marketlane.png)](https://guhanp09.github.io/project-portfolio/marketlane/)
+
+## Start with this decision
+
+Compare oldest-first with daily optimization under the same two-category setting. Oldest-first filled 93.7% of simulated requests versus 90.3% for the optimizer. Then try the higher fee to see the trade-off between fill and contribution.
+
+<details>
+<summary>Project chronology</summary>
 
 Original project work ran from July to December 2022. The GitHub edition was published on 11 November 2026. The simulator, toolchain and results below describe the published edition.
 
-MarketLane models a two-sided creative-services market with supplier capacity, skill compatibility, minimum payouts,
-buyer budgets, quality requirements and expiring demand. It compares launch breadth, fee choices and matching policies,
-then reconciles fulfilment, seller earnings and platform contribution. This is a decision-support simulator, not a
-system for ranking real job applicants.
-
-![Launch policy comparison](reports/comparison.png)
+</details>
 
 ## A useful finding from the model
 

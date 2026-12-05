@@ -2,13 +2,13 @@
 
 Compare launch scope, pricing and matching policies for a creative-services marketplace with limited seller capacity.
 
-**[Compare launch policies](https://guhanp09.github.io/project-portfolio/marketlane/)** · [Decision memo](reports/decision.md) · [Run from source](#run)
+**[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/marketlane/#tutorial)** · [Decision memo](reports/decision.md) · [Run from source](#run)
 
-[![MarketLane walkthrough showing fill, modeled contribution and wait under oldest-first matching](https://guhanp09.github.io/project-portfolio/assets/previews/marketlane.png)](https://guhanp09.github.io/project-portfolio/marketlane/)
+[![MarketLane tutorial highlights fill rate for oldest-first matching](https://guhanp09.github.io/project-portfolio/assets/previews/marketlane.png?v=guide)](https://guhanp09.github.io/project-portfolio/marketlane/#tutorial)
 
-## Start with this decision
+## What you’ll try
 
-Compare oldest-first with daily optimization under the same two-category setting. Oldest-first filled 93.7% of simulated requests versus 90.3% for the optimizer. Then try the higher fee to see the trade-off between fill and contribution.
+Try two matching policies, then compare what happens when you add categories or raise the fee. The tutorial highlights the simulated fill rate, wait time and contribution behind the launch decision.
 
 <details>
 <summary>Project chronology</summary>
